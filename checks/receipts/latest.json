@@ -1,21 +1,21 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-28",
   "receipts": [
     {
       "project": "answer-checker",
       "eval": "unit",
-      "passed": 81,
-      "total": 81,
-      "commit": "89357c1",
-      "file": "2026-11-23-answer-checker-unit.json"
+      "passed": 96,
+      "total": 96,
+      "commit": "70e6cf6",
+      "file": "2026-11-28-answer-checker-unit.json"
     },
     {
       "project": "answer-checker",
       "eval": "handbook-samples",
       "passed": 12,
       "total": 12,
-      "commit": "89357c1",
-      "file": "2026-11-23-answer-checker-handbook-samples.json"
+      "commit": "70e6cf6",
+      "file": "2026-11-28-answer-checker-handbook-samples.json"
     }
   ]
 }
