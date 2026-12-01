@@ -3,3 +3,10 @@ week,topic,mentions,sources
 2026-W47,model routing,1,evalshift
 2026-W47,german llm benchmarks,3,moeve; benger; peerbench
 2026-W47,eu ai act,1,white & case
+2026-W48,agent evals,5,multi-run rag paper; shellbench; stripe evals; samaya; anthropic rust migration
+2026-W48,model routing,0,
+2026-W48,german llm benchmarks,0,peerbench unchanged since 16 Oct
+2026-W48,eu ai act,1,ec article 50 faq
+2026-W48,cited retrieval,2,google agent retrieval; multi-run rag paper
+2026-W48,provider data retention,2,langdock changelog; vercel canary audits
+2026-W48,formal verification,1,deepmind lean
