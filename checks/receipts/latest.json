@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "receipts": [
     {
       "project": "answer-checker",
@@ -7,7 +7,7 @@
       "passed": 96,
       "total": 96,
       "commit": "70e6cf6",
-      "file": "2026-11-28-answer-checker-unit.json"
+      "file": "2026-12-05-answer-checker-unit.json"
     },
     {
       "project": "answer-checker",
@@ -15,7 +15,7 @@
       "passed": 12,
       "total": 12,
       "commit": "70e6cf6",
-      "file": "2026-11-28-answer-checker-handbook-samples.json"
+      "file": "2026-12-05-answer-checker-handbook-samples.json"
     }
   ]
 }
