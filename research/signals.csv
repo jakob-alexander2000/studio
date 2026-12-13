@@ -18,3 +18,14 @@ week,topic,mentions,sources
 2026-W49,provider data retention,0,
 2026-W49,formal verification,0,
 2026-W49,document image retrieval,1,ibm granite
+2026-W50,agent evals,9,harnesstax; freehand; specbench; mergeready-bench; evidencequest; intent override study; muddlebench; cooperation bench; benchmark best practices
+2026-W50,model routing,2,gemini 4 argon reroute; langdock model gateway
+2026-W50,german llm benchmarks,0,peerbench unchanged since 16 Oct
+2026-W50,eu ai act,0,
+2026-W50,cited retrieval,1,grounded-bridge reranking
+2026-W50,provider data retention,0,
+2026-W50,formal verification,0,
+2026-W50,document image retrieval,0,
+2026-W50,harness cost,3,harnesstax; freehand; anthropic unhobbling
+2026-W50,llm judges,2,gemini decisions api; agnost
+2026-W50,agent identity,1,workload authorization grant
