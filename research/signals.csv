@@ -10,3 +10,11 @@ week,topic,mentions,sources
 2026-W48,cited retrieval,2,google agent retrieval; multi-run rag paper
 2026-W48,provider data retention,2,langdock changelog; vercel canary audits
 2026-W48,formal verification,1,deepmind lean
+2026-W49,agent evals,6,agent management science; strands harness optimisation; databricks try again; handsoffbench; rho-bench; visa commerce benchmark
+2026-W49,model routing,1,bedrock gateway smart routing
+2026-W49,german llm benchmarks,0,peerbench unchanged since 16 Oct
+2026-W49,eu ai act,1,pitch.law article 50
+2026-W49,cited retrieval,1,aws context
+2026-W49,provider data retention,0,
+2026-W49,formal verification,0,
+2026-W49,document image retrieval,1,ibm granite
