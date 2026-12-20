@@ -29,3 +29,17 @@ week,topic,mentions,sources
 2026-W50,harness cost,3,harnesstax; freehand; anthropic unhobbling
 2026-W50,llm judges,2,gemini decisions api; agnost
 2026-W50,agent identity,1,workload authorization grant
+2026-W51,agent evals,6,silent failures study; verticalexploit; harness sensitivity audit; apex-agents pro; deepwork; syllo-eval
+2026-W51,model routing,2,copilot fusion; perplexity cli
+2026-W51,german llm benchmarks,0,peerbench unchanged since 16 Oct
+2026-W51,eu ai act,0,
+2026-W51,cited retrieval,2,spreadrag; disc
+2026-W51,provider data retention,1,vercel audited zdr
+2026-W51,formal verification,0,
+2026-W51,document image retrieval,0,
+2026-W51,harness cost,1,perplexity cli
+2026-W51,llm judges,3,raven-1; gemini decision 2; nemotron 3.5 decision
+2026-W51,agent identity,0,
+2026-W51,agent security,2,verticalexploit; ai hulud
+2026-W51,agent tracing,2,claude platform opentelemetry; syllo-eval
+2026-W51,german market adoption,2,bitkom; langdock changelog
