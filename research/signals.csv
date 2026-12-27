@@ -43,3 +43,19 @@ week,topic,mentions,sources
 2026-W51,agent security,2,verticalexploit; ai hulud
 2026-W51,agent tracing,2,claude platform opentelemetry; syllo-eval
 2026-W51,german market adoption,2,bitkom; langdock changelog
+2026-W52,agent evals,4,aa-inboxbench; modal-bench; rsibench; benchsage
+2026-W52,model routing,0,
+2026-W52,german llm benchmarks,0,peerbench unchanged since 16 Oct
+2026-W52,eu ai act,1,scientific panel opinion
+2026-W52,cited retrieval,0,
+2026-W52,provider data retention,1,langdock changelog
+2026-W52,formal verification,1,symbolic software
+2026-W52,document image retrieval,0,
+2026-W52,harness cost,0,
+2026-W52,llm judges,3,decibel; mobius 1.0; audit starvation
+2026-W52,agent identity,0,
+2026-W52,agent security,3,metr control assessment; deepmind oversight agent; openai eim-1 report
+2026-W52,agent tracing,0,
+2026-W52,german market adoption,1,langdock changelog
+2026-W52,human oversight,3,openai oversight study; audit starvation; openai auto review
+2026-W52,small open models,2,epoch laptop gap; mobius 1.0
